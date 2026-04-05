@@ -1,0 +1,13 @@
+BACKUP ~weidu_external/DarkHorizon-Fix/backup~
+AUTHOR ~~
+VERSION ~~
+
+BEGIN ~Fix DarkHorizon wed~
+DESIGNATED 1
+LABEL ~DarkHorizon-wed~
+
+
+COPY_EXISTING ~CM3372.are~ ~override/CM3372.are~
+	WRITE_ASCII 0x08 ~AR5403~ (8)
+COPY_EXISTING ~CM3373.are~ ~override/CM3373.are~
+	WRITE_ASCII 0x08 ~AR1802~ (8)
